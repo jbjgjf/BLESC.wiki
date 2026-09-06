@@ -2,6 +2,8 @@
 
 > 公開設計案 / 2026-09-06 / 実装待ち。[同期元の版](https://github.com/jbjgjf/BLESC/blob/d176119/sentra/docs/world-model/architecture.md)・[文書PR](https://github.com/jbjgjf/BLESC/pull/157)。実装状況はIssueとPRで確認する。
 
+数式はWiki上で読めるようSVGで表示しています。LaTeX原文は「同期元の版」から参照できます。
+
 [入口](https://github.com/jbjgjf/BLESC/wiki/Research-Engine) / 版 `research-plan-v1` / 実装前の仕様
 
 ## 問題と到達目標
@@ -40,9 +42,9 @@ flowchart LR
 
 ## 内部モデルと説明の対応
 
-履歴を $\mathcal H_t$、高次元の内部状態を $h_t$、解釈可能な状態を $z_t=\tau(h_t)$ とする。$h$ の各成分を、そのまま特定の感情と命名しない。$z$ の名前は測定との対応と評価の結果に基づく。
+履歴を <img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/485fe2b5d0f23292.svg" alt="\mathcal H_t" width="23" height="16">、高次元の内部状態を <img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/6a59abf1590da56e.svg" alt="h_t" width="18" height="17">、解釈可能な状態を <img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/c07e23b91e707e0e.svg" alt="z_t=\tau(h_t)" width="83" height="20"> とする。<img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/05f96ad34ce6669d.svg" alt="h" width="11" height="14"> の各成分を、そのまま特定の感情と命名しない。<img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/40c3e2b505699b72.svg" alt="z" width="9" height="9"> の名前は測定との対応と評価の結果に基づく。
 
-詳細モデルの遷移 $F$ と説明モデル $g$ に対し、$\tau(F(h,a))\approx g(\tau(h),\omega(a))$ を検証する。$a$ はモデル内操作、$\omega$ は説明モデルへの操作の対応。詳細側の変化を説明側でも再現することが「忠実」である。現実の人への介入効果の正しさは別の検証である。
+詳細モデルの遷移 <img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/e75f0edc46dc368b.svg" alt="F" width="15" height="13"> と説明モデル <img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/23009c376bb95b17.svg" alt="g" width="10" height="13"> に対し、<img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/a6980d6fe3a980a9.svg" alt="\tau(F(h,a))\approx g(\tau(h),\omega(a))" width="213" height="20"> を検証する。<img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/d0bb3b13ce91f251.svg" alt="a" width="11" height="9"> はモデル内操作、<img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/265659e4933da0c2.svg" alt="\omega" width="12" height="9"> は説明モデルへの操作の対応。詳細側の変化を説明側でも再現することが「忠実」である。現実の人への介入効果の正しさは別の検証である。
 
 説明状態が将来予測に十分でなければ、記憶状態や説明できない残差を明示的に保持する。圧縮した状態がマルコフ性を保つと最初から仮定しない。
 

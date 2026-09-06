@@ -2,6 +2,8 @@
 
 > 公開設計案 / 2026-09-06 / 実装待ち。[同期元の版](https://github.com/jbjgjf/BLESC/blob/d176119/sentra/docs/world-model/research-evidence.md)・[文書PR](https://github.com/jbjgjf/BLESC/pull/157)。実装状況はIssueとPRで確認する。
 
+数式はWiki上で読めるようSVGで表示しています。LaTeX原文は「同期元の版」から参照できます。
+
 [入口](https://github.com/jbjgjf/BLESC/wiki/Research-Engine) / 確認日 2026-09-06。論文の結果とBLESCへの応用仮説を同じ主張にしない。
 
 | 出典 | 原研究が扱うこと | BLESCでの位置づけ・限界 |
@@ -26,7 +28,7 @@
 - 「予測できれば構成概念妥当性は不要」：予測は反証可能な評価を増やすが、その変数を不安等と呼ぶ妥当性の検証は残る。
 - 「Hawkesにすると不定期観測の問題が消える」：イベントの発生時刻と、本人が記録した時刻・記録しなかった過程は別。時間の区別を保存する。
 - 「制御可能性から人への介入標的が決まる」：可制御性は仮定した動的モデルと許される入力に対する性質。人へ実行可能な操作・モデルの正しさ・制約を別に確認する。
-- 「統計的複雑性Cμは状態数」：$C_\mu=H(S)$ は状態分布のエントロピー。K状態が等確率のときだけ $C_\mu=\log_2K$。臨床的な悪化指標であるとも限らない。
+- 「統計的複雑性Cμは状態数」：<img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/3e84721b7143f51f.svg" alt="C_\mu=H(S)" width="93" height="21"> は状態分布のエントロピー。K状態が等確率のときだけ <img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/b235b38c01c67f7b.svg" alt="C_\mu=\log_2K" width="102" height="20">。臨床的な悪化指標であるとも限らない。
 - 「50×21は独立な1,050例」：個人内の依存がある。日ごとのランダム分割で同じ人の将来を訓練へ混ぜない。
 - 「最先端論文を全部組み込めば最良」：各要素を除いた比較実験で寄与を測る。論文の発表年はBLESCでの優越性を証明しない。
 

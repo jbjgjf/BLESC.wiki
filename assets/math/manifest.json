@@ -1,0 +1,610 @@
+[
+  {
+    "file": "Research-Architecture.md",
+    "tex": "\\mathcal H_t",
+    "display": false,
+    "asset": "485fe2b5d0f23292.svg",
+    "width": 23,
+    "height": 16
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "h_t",
+    "display": false,
+    "asset": "6a59abf1590da56e.svg",
+    "width": 18,
+    "height": 17
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "z_t=\\tau(h_t)",
+    "display": false,
+    "asset": "c07e23b91e707e0e.svg",
+    "width": 83,
+    "height": 20
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "h",
+    "display": false,
+    "asset": "05f96ad34ce6669d.svg",
+    "width": 11,
+    "height": 14
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "z",
+    "display": false,
+    "asset": "40c3e2b505699b72.svg",
+    "width": 9,
+    "height": 9
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "F",
+    "display": false,
+    "asset": "e75f0edc46dc368b.svg",
+    "width": 15,
+    "height": 13
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "g",
+    "display": false,
+    "asset": "23009c376bb95b17.svg",
+    "width": 10,
+    "height": 13
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "\\tau(F(h,a))\\approx g(\\tau(h),\\omega(a))",
+    "display": false,
+    "asset": "a6980d6fe3a980a9.svg",
+    "width": 213,
+    "height": 20
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "a",
+    "display": false,
+    "asset": "d0bb3b13ce91f251.svg",
+    "width": 11,
+    "height": 9
+  },
+  {
+    "file": "Research-Architecture.md",
+    "tex": "\\omega",
+    "display": false,
+    "asset": "265659e4933da0c2.svg",
+    "width": 12,
+    "height": 9
+  },
+  {
+    "file": "Research-Evaluation.md",
+    "tex": "n^{-1}\\sum(p_i-y_i)^2",
+    "display": false,
+    "asset": "6194bbdf1a22a98d.svg",
+    "width": 132,
+    "height": 21
+  },
+  {
+    "file": "Research-Evidence.md",
+    "tex": "C_\\mu=H(S)",
+    "display": false,
+    "asset": "3e84721b7143f51f.svg",
+    "width": 93,
+    "height": 21
+  },
+  {
+    "file": "Research-Evidence.md",
+    "tex": "C_\\mu=\\log_2K",
+    "display": false,
+    "asset": "b235b38c01c67f7b.svg",
+    "width": 102,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "z=(2,5)",
+    "display": false,
+    "asset": "8123a1831fe37887.svg",
+    "width": 77,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "A=\\begin{pmatrix}0.8&0.1\\\\0&0.6\\end{pmatrix}",
+    "display": false,
+    "asset": "0c0bee76fa66b814.svg",
+    "width": 136,
+    "height": 46
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "Az=(2.1,3)",
+    "display": false,
+    "asset": "b1cdd06b5ad524d6.svg",
+    "width": 106,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "p(y\\mid h)",
+    "display": false,
+    "asset": "d6edf351f7fd1e33.svg",
+    "width": 61,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\mathbb E[Y]=\\sum_y yp(y)",
+    "display": false,
+    "asset": "869213452f543119.svg",
+    "width": 138,
+    "height": 23
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\operatorname{Var}(Y)=\\mathbb E[(Y-\\mathbb E[Y])^2]",
+    "display": false,
+    "asset": "837b30e917a89e49.svg",
+    "width": 208,
+    "height": 21
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\mathcal N(\\mu,\\Sigma)",
+    "display": false,
+    "asset": "722fb6b47102c83d.svg",
+    "width": 68,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\mu",
+    "display": false,
+    "asset": "15cfec7431c10969.svg",
+    "width": 12,
+    "height": 13
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\Sigma",
+    "display": false,
+    "asset": "0e4b6f49b9b46533.svg",
+    "width": 14,
+    "height": 13
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\Sigma=LL^\\top+\\varepsilon I",
+    "display": false,
+    "asset": "ad0c9bf40df57472.svg",
+    "width": 119,
+    "height": 18
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "I",
+    "display": false,
+    "asset": "442a2ca066b044f8.svg",
+    "width": 10,
+    "height": 13
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\varepsilon>0",
+    "display": false,
+    "asset": "597a7d5d8d56b152.svg",
+    "width": 44,
+    "height": 14
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "p(\\theta\\mid\\mathcal D)=\\frac{p(\\mathcal D\\mid\\theta)p(\\theta)}{p(\\mathcal D)}",
+    "display": true,
+    "asset": "b6533a47e0eef699.svg",
+    "width": 195,
+    "height": 46
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\theta",
+    "display": false,
+    "asset": "75e51a37244b90e1.svg",
+    "width": 9,
+    "height": 14
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\mathcal D",
+    "display": false,
+    "asset": "2b3c541de896d8bc.svg",
+    "width": 15,
+    "height": 13
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\theta_i\\sim\\mathcal N(\\mu,\\tau^2)",
+    "display": false,
+    "asset": "e89a0bfd40293c60.svg",
+    "width": 113,
+    "height": 21
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "L=\\frac1n\\sum_i(\\hat y_i-y_i)^2",
+    "display": false,
+    "asset": "538c26d87b90aadf.svg",
+    "width": 162,
+    "height": 24
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\nabla_\\theta L",
+    "display": false,
+    "asset": "419672b270aa004f.svg",
+    "width": 37,
+    "height": 16
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\theta\\leftarrow\\theta-\\eta\\nabla_\\theta L",
+    "display": false,
+    "asset": "9e037eb74dad8cce.svg",
+    "width": 117,
+    "height": 18
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\eta",
+    "display": false,
+    "asset": "4cd8ffe0cb9f013f.svg",
+    "width": 10,
+    "height": 13
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\lambda\\sum_j|\\theta_j|",
+    "display": false,
+    "asset": "7a3a819eba882625.svg",
+    "width": 72,
+    "height": 23
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\dot z=f(z)",
+    "display": false,
+    "asset": "00c9fe1fb7fc0035.svg",
+    "width": 69,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\dot z=-\\lambda z",
+    "display": false,
+    "asset": "1fa63d89740eb3e9.svg",
+    "width": 69,
+    "height": 17
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "z(t)=z(0)e^{-\\lambda t}",
+    "display": false,
+    "asset": "766936350c38cbba.svg",
+    "width": 123,
+    "height": 21
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "1/\\lambda",
+    "display": false,
+    "asset": "e8ade2bd8f89c717.svg",
+    "width": 31,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\lambda",
+    "display": false,
+    "asset": "8e48694841afa98a.svg",
+    "width": 12,
+    "height": 14
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "dz=f(z)dt+L\\,dW_t",
+    "display": false,
+    "asset": "325ec9b4a0c0398b.svg",
+    "width": 169,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "W_t",
+    "display": false,
+    "asset": "6474e613eb948842.svg",
+    "width": 25,
+    "height": 16
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\Delta t",
+    "display": false,
+    "asset": "0ccef5ec70f42d6c.svg",
+    "width": 23,
+    "height": 14
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "\\sqrt{\\Delta t}",
+    "display": false,
+    "asset": "19f14f6a7ae6b82b.svg",
+    "width": 39,
+    "height": 21
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "H(X)=-\\sum_xp(x)\\log_2p(x)",
+    "display": false,
+    "asset": "34d95cd15d5e60bd.svg",
+    "width": 233,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "I(X;Y)=H(X)-H(X\\mid Y)",
+    "display": false,
+    "asset": "4ec7661c138c2ff4.svg",
+    "width": 239,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "p(y\\mid x)",
+    "display": false,
+    "asset": "059cf211bf96a47b.svg",
+    "width": 61,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Foundations.md",
+    "tex": "p(y\\mid do(x))",
+    "display": false,
+    "asset": "feca387a2631ebfd.svg",
+    "width": 95,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "E",
+    "display": false,
+    "asset": "5864a2ca82e50724.svg",
+    "width": 15,
+    "height": 13
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "h_t=E(\\mathcal H_t)",
+    "display": false,
+    "asset": "91bb3e9db4553a89.svg",
+    "width": 95,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "h_t",
+    "display": false,
+    "asset": "6a59abf1590da56e.svg",
+    "width": 18,
+    "height": 17
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "L_{rep}=\\sum_k\\|P_k(E(\\mathcal H_t))-\\operatorname{sg}(\\bar E(y_{t+k}))\\|^2+\\lambda R",
+    "display": true,
+    "asset": "4d61b402e36ad608.svg",
+    "width": 371,
+    "height": 42
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "P_k",
+    "display": false,
+    "asset": "e98dc06ec262f43f.svg",
+    "width": 21,
+    "height": 16
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\bar E",
+    "display": false,
+    "asset": "0cbf5aa67358636c.svg",
+    "width": 15,
+    "height": 18
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "R",
+    "display": false,
+    "asset": "b45559a58b73b5fa.svg",
+    "width": 15,
+    "height": 14
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\tau",
+    "display": false,
+    "asset": "79a054aa0740dde8.svg",
+    "width": 10,
+    "height": 9
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\omega",
+    "display": false,
+    "asset": "265659e4933da0c2.svg",
+    "width": 12,
+    "height": 9
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\tau(F(h,a))\\approx g(\\tau(h),\\omega(a))",
+    "display": false,
+    "asset": "a6980d6fe3a980a9.svg",
+    "width": 213,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\tau_\\#P",
+    "display": false,
+    "asset": "bd91e329cbe44467.svg",
+    "width": 36,
+    "height": 19
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\tau",
+    "display": false,
+    "asset": "79a054aa0740dde8.svg",
+    "width": 10,
+    "height": 9
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "L_{abs}=\\mathbb E_{h,a}\\left[W_2^2(\\tau_\\#K_F(\\cdot\\mid h,a),K_g(\\cdot\\mid\\tau(h),\\omega(a)))\\right]",
+    "display": true,
+    "asset": "f60f4fd5cad9521c.svg",
+    "width": 419,
+    "height": 24
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "W_2",
+    "display": false,
+    "asset": "a8ddc60460c54884.svg",
+    "width": 27,
+    "height": 16
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\tau",
+    "display": false,
+    "asset": "79a054aa0740dde8.svg",
+    "width": 10,
+    "height": 9
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\dot z=Az+Bw,\\ \\dot w=Cz+Dw",
+    "display": false,
+    "asset": "c53580c1ab1df077.svg",
+    "width": 237,
+    "height": 19
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\dot z(t)=Az(t)+Be^{Dt}w(0)+\\int_0^tBe^{D(t-s)}Cz(s)ds",
+    "display": true,
+    "asset": "a22c1dc40013519d.svg",
+    "width": 389,
+    "height": 47
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "e^{Dt}",
+    "display": false,
+    "asset": "4d7992365ad03a64.svg",
+    "width": 27,
+    "height": 17
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "r_t",
+    "display": false,
+    "asset": "34f23ef5bb17d2d1.svg",
+    "width": 16,
+    "height": 12
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "F_{r_t}",
+    "display": false,
+    "asset": "c23f5278a1edb60f.svg",
+    "width": 25,
+    "height": 18
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\dot z_3=a z_1+b z_2+c z_1z_2",
+    "display": false,
+    "asset": "f7d9a9106937fc5f.svg",
+    "width": 184,
+    "height": 18
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\ell_1",
+    "display": false,
+    "asset": "81509253065f3bbe.svg",
+    "width": 17,
+    "height": 17
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "J_{jk}=\\partial f_j/\\partial z_k",
+    "display": false,
+    "asset": "c2d97fd37176f157.svg",
+    "width": 115,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "p(G,\\Theta,Z\\mid\\mathcal D)",
+    "display": false,
+    "asset": "5272eac0cde48926.svg",
+    "width": 116,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "\\mathcal M(\\mathcal D)",
+    "display": false,
+    "asset": "ddcf9c176e8a16e0.svg",
+    "width": 53,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "[\\inf_M Q(M),\\sup_M Q(M)]",
+    "display": false,
+    "asset": "504897383da654ad.svg",
+    "width": 207,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "q^*=\\arg\\max_q[I(Q;Y_q\\mid\\mathcal D)-\\lambda\\operatorname{Burden}(q)]",
+    "display": false,
+    "asset": "00c44ffeea347ce6.svg",
+    "width": 346,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "p(M\\mid h,\\text{予定,負担})p(y\\mid h,M=1,\\text{質問})",
+    "display": false,
+    "asset": "b2d8d92fbce50ade.svg",
+    "width": 332,
+    "height": 20
+  },
+  {
+    "file": "Research-Math-Models.md",
+    "tex": "L=L_{forecast}+\\lambda_aL_{abs}+\\lambda_zL_{anchor}+\\lambda_rR",
+    "display": false,
+    "asset": "9f375d0170cdcc72.svg",
+    "width": 335,
+    "height": 19
+  }
+]

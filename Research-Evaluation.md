@@ -2,6 +2,8 @@
 
 > 公開設計案 / 2026-09-06 / 実装待ち。[同期元の版](https://github.com/jbjgjf/BLESC/blob/e91234e/sentra/docs/world-model/evaluation.md)・[文書PR](https://github.com/jbjgjf/BLESC/pull/158)。実装状況はIssueとPRで確認する。
 
+数式はWiki上で読めるようSVGで表示しています。LaTeX原文は「同期元の版」から参照できます。
+
 [入口](https://github.com/jbjgjf/BLESC/wiki/Research-Engine) / 版 `research-plan-v1`。T5は評価条件を先に固定し、T2〜T4の学習成果を独立に採点する。
 
 ## 72時間での受け入れ
@@ -38,7 +40,7 @@ trainだけで正規化・特徴量選択・エンコーダーfitを行い、val
 | 対象 | 指標 | 解釈上の条件 |
 | --- | --- | --- |
 | 連続値予測 | MAE/RMSE、モデルが分布を返す場合はNLL等 | 同じ単位・target・splitで比較する |
-| 二値事象の予測 | Brier score $n^{-1}\sum(p_i-y_i)^2$ | 二値の独立した観測がある場合に限る |
+| 二値事象の予測 | Brier score <img src="https://raw.githubusercontent.com/wiki/jbjgjf/BLESC/assets/math/6194bbdf1a22a98d.svg" alt="n^{-1}\sum(p_i-y_i)^2" width="132" height="21"> | 二値の独立した観測がある場合に限る |
 | 予測区間 | 50/90%被覆率と平均幅 | 区間を広げただけの改善を防ぐ |
 | 説明の忠実さ | paired rolloutの平均一致誤差、利用可能なら分布距離 | モデル内操作の範囲と推定方法を表示 |
 | 構造回復 | precision/recall/F1、符号の一致 | 真の軸が既知の合成条件のみ。未整列の潜在軸で比較しない |
