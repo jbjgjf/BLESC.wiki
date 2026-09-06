@@ -1,0 +1,21 @@
+## BLESC
+
+- [Home](https://github.com/jbjgjf/BLESC/wiki/Home)
+- [研究エンジンの入口](https://github.com/jbjgjf/BLESC/wiki/Research-Engine)
+- [全体設計](https://github.com/jbjgjf/BLESC/wiki/Research-Architecture)
+- [数学入門](https://github.com/jbjgjf/BLESC/wiki/Research-Math-Foundations)
+- [モデルの数学](https://github.com/jbjgjf/BLESC/wiki/Research-Math-Models)
+- [研究根拠と限界](https://github.com/jbjgjf/BLESC/wiki/Research-Evidence)
+- [受け渡し仕様](https://github.com/jbjgjf/BLESC/wiki/Research-Contracts)
+- [独立評価](https://github.com/jbjgjf/BLESC/wiki/Research-Evaluation)
+- [72時間計画](https://github.com/jbjgjf/BLESC/wiki/Research-Delivery)
+- [Claudeへの共通指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-Briefs)
+- [T0 担当指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-T0)
+- [T1 担当指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-T1)
+- [T2 担当指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-T2)
+- [T3 担当指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-T3)
+- [T4 担当指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-T4)
+- [T5 担当指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-T5)
+- [T6 担当指示](https://github.com/jbjgjf/BLESC/wiki/Research-Team-T6)
+
+[実行Project](https://github.com/users/jbjgjf/projects/4) / [設計Discussion](https://github.com/jbjgjf/BLESC/discussions/160)
