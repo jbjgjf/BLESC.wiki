@@ -24,6 +24,10 @@ This Wiki is the entry point for collaboration. Product specifications and resea
 
 ## Current pilot gate
 
-The planned pilot is **50 students × 21 days**: 14 baseline days and 7 post-baseline observation days, for up to 1,050 diary entries. Enrollment does not begin until the active blockers [#131–#135](https://github.com/jbjgjf/BLESC/issues?q=is%3Aopen%20label%3Apilot-blocker) are resolved and verified in a dry run.
+The planned pilot is **50 students × 21 days**: 14 baseline days and 7 post-baseline observation days, for up to 1,050 diary entries. Enrollment does not begin until [Epic #161](https://github.com/jbjgjf/BLESC/issues/161), including the original blockers #131–#135, is complete and the 10-account × 3-day dry run passes.
 
 The operating decision and implementation sequence live in [Discussion #137](https://github.com/jbjgjf/BLESC/discussions/137).
+
+- [招待コード・本人同意・保護者確認の設計](https://github.com/jbjgjf/BLESC/wiki/Pilot-Enrollment)
+- [Claude Codeへ渡す実装順と共通指示](https://github.com/jbjgjf/BLESC/wiki/Pilot-Claude-Code-Runbook)
+- [10アカウント×3日のdry run判定表](https://github.com/jbjgjf/BLESC/wiki/Pilot-Dry-Run)

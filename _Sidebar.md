@@ -1,6 +1,9 @@
 ## BLESC
 
 - [Home](https://github.com/jbjgjf/BLESC/wiki/Home)
+- [パイロット参加設計](https://github.com/jbjgjf/BLESC/wiki/Pilot-Enrollment)
+- [Pilot Claude Code Runbook](https://github.com/jbjgjf/BLESC/wiki/Pilot-Claude-Code-Runbook)
+- [Pilot Dry Run](https://github.com/jbjgjf/BLESC/wiki/Pilot-Dry-Run)
 - [研究エンジンの入口](https://github.com/jbjgjf/BLESC/wiki/Research-Engine)
 - [全体設計](https://github.com/jbjgjf/BLESC/wiki/Research-Architecture)
 - [数学入門](https://github.com/jbjgjf/BLESC/wiki/Research-Math-Foundations)
